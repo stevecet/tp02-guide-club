@@ -1,1 +1,2 @@
-# tp02-guide-club
+# Guide du club
+Le club se réunit chaque mercredi.
